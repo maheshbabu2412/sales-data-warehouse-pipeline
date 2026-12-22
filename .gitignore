@@ -1,0 +1,20 @@
+# Downloaded datasets are never committed (Kaggle/UCI terms; see README)
+data/raw/
+data/*.csv
+data/*.xlsx
+*.zip
+
+# Generated warehouse + reports
+output/
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credentials / local config
+kaggle.json
+.env

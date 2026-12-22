@@ -1,0 +1,3 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country
+900001,SKU1001,ILLUSTRATIVE SAMPLE PRODUCT,6,12/1/2010 8:26,2.55,12001,United Kingdom
+C900002,SKU1001,ILLUSTRATIVE SAMPLE PRODUCT,-6,12/1/2010 9:00,2.55,12001,United Kingdom

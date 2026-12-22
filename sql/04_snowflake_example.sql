@@ -1,0 +1,12 @@
+-- OPTIONAL / FUTURE EXAMPLE ONLY -- not executed by this repo.
+-- How the same star schema + merge would look in Snowflake if the Kaggle
+-- file (or real source extracts) were landed there via a stage + COPY INTO.
+-- No Snowflake account is used by this demo.
+--
+-- COPY INTO stg_ecommerce_transactions
+--   FROM @my_stage/data.csv FILE_FORMAT = (TYPE = CSV SKIP_HEADER = 1);
+--
+-- MERGE INTO fact_sales t
+-- USING cleansed_sales s ON t.line_key = s.line_key
+-- WHEN MATCHED THEN UPDATE SET t.line_amount = s.line_amount
+-- WHEN NOT MATCHED THEN INSERT (line_key, invoice_no, ...) VALUES (...);
